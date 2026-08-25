@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shreeyog.engteck",
+      "sha256_cert_fingerprints": [
+        "A1:56:22:F5:E6:C0:17:78:A0:39:88:34:6D:64:4B:D0:51:53:D6:C8:CB:91:96:5F:9B:3E:7D:FE:E9:45:2F:2F"
+      ]
+    }
+  }
+]
